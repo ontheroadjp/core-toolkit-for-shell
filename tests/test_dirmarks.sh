@@ -41,7 +41,7 @@ run_case() {
         cat
     } > "$home/case"
     actual="$(cd "$home" && env -i HOME="$home" PATH="$work/bin:$PATH" \
-        timeout 10 "${command[@]}" "$home/case" </dev/null 2>&1)" || actual+=" [exit $?]"
+        timeout 3 "${command[@]}" "$home/case" </dev/null 2>&1)" || actual+=" [exit $?]"
     actual="${actual//"$home"/HOME}"
     if [ "$actual" = "$expected" ]; then
         echo "ok   - $shell: $name"
@@ -89,6 +89,36 @@ cd "$HOME/with space"
 mm
 cd /
 export FZF_PICK=space
+marks
+pwd
+EOF
+    run_case "$shell" 'm and n handle paths containing a space' $'markd!\nmarkd!\nHOME/with space\nHOME/plain' <<'EOF'
+cd "$HOME/with space"
+mm
+cd "$HOME/plain"
+nn
+cd /
+m
+pwd
+n
+pwd
+EOF
+    run_case "$shell" 'a data directory containing a space works' $'markd!\nHOME/plain\nHOME/plain' <<'EOF'
+export DIRMARKS_DATA_DIR="$HOME/with space/data"
+cd "$HOME/plain"
+mm
+cd /
+m
+pwd
+cd /
+export FZF_PICK=plain
+marks
+pwd
+EOF
+    # Standard input stays open without data here, so waiting for input ends in a timeout.
+    run_case "$shell" 'marks without any mark is reported and does not wait' $'not set.\n/' <<'EOF'
+cd /
+exec < <(sleep 5 2>/dev/null)
 marks
 pwd
 EOF

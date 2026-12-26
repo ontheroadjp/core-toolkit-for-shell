@@ -1,5 +1,5 @@
 {
-  "name": "shell-core-tools",
+  "name": "core-toolkit-for-shell",
   "version": "1.0.0",
   "description": "A collection of lightweight shell utilities for everyday terminal workflows.",
   "main": "index.js",
@@ -10,15 +10,15 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ontheroadjp/shell-core-tools.git"
+    "url": "git+https://github.com/ontheroadjp/core-toolkit-for-shell.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/ontheroadjp/shell-core-tools/issues"
+    "url": "https://github.com/ontheroadjp/core-toolkit-for-shell/issues"
   },
-  "homepage": "https://github.com/ontheroadjp/shell-core-tools#readme",
+  "homepage": "https://github.com/ontheroadjp/core-toolkit-for-shell#readme",
   "devDependencies": {
     "vitepress": "^1.6.4"
   }

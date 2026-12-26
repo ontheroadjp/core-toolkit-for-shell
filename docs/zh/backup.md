@@ -9,13 +9,13 @@
 赋予脚本执行权限，并添加到 `PATH`：
 
 ```bash
-chmod +x /path/to/shell-core-tools/backup/backup.sh
+chmod +x /path/to/core-toolkit-for-shell/backup/backup.sh
 ```
 
 在 `~/.zshrc` 或 `~/.bashrc` 中添加：
 
 ```bash
-export PATH="/path/to/shell-core-tools/backup:$PATH"
+export PATH="/path/to/core-toolkit-for-shell/backup:$PATH"
 ```
 
 ## 命令

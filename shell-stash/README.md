@@ -7,7 +7,7 @@ Stash location is controlled by the `$SHELL_STASH_DATA_DIR` environment variable
 ## Installation
 
 ```zsh
-chmod +x /path/to/shell-core-tools/shell-stash/shell-stash.sh
+chmod +x /path/to/core-toolkit-for-shell/shell-stash/shell-stash.sh
 ```
 
 Optionally add to your `PATH`.

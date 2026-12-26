@@ -6,12 +6,10 @@ main 向けの PR で動く。権限は `contents: read` だけで、公開は�
 
 | ジョブ | 内容 |
 |---|---|
-| `shell` | bash スクリプトの `bash -n`、`dirmarks.fnc` の `zsh -n`、dirmarks の動作テスト |
+| `shell` | bash スクリプトと `dirmarks.fnc` の `bash -n`、`dirmarks.fnc` の `zsh -n`、dirmarks（zsh と bash）と shell-stash の動作テスト |
 | `docs` | `npm ci`、`npm run docs:build`、内部向け文書がビルド結果に含まれないことの確認 |
 
 `docs` ジョブがビルド結果を調べるのは、`docs/` が公開サイトのソースを兼ね、除外設定の漏れがそのまま公開につながるため。
-
-`dirmarks.fnc` の `bash -n` と、bash での動作テストは対象に含まれない（理由は `test.md`）。
 
 ## サイトの公開（`.github/workflows/deploy.yml`）
 

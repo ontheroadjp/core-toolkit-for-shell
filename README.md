@@ -1,4 +1,4 @@
-# shell-core-tools
+# core-toolkit-for-shell
 
 A collection of lightweight shell utilities for everyday terminal workflows.
 
@@ -19,8 +19,8 @@ A collection of lightweight shell utilities for everyday terminal workflows.
 Make the scripts executable and add them to your `PATH`:
 
 ```zsh
-chmod +x /path/to/shell-core-tools/backup/backup.sh
-chmod +x /path/to/shell-core-tools/shell-stash/shell-stash.sh
+chmod +x /path/to/core-toolkit-for-shell/backup/backup.sh
+chmod +x /path/to/core-toolkit-for-shell/shell-stash/shell-stash.sh
 ```
 
 ### dirmarks
@@ -28,7 +28,7 @@ chmod +x /path/to/shell-core-tools/shell-stash/shell-stash.sh
 Source `dirmarks.fnc` in your `~/.zshrc` (or `~/.bashrc`):
 
 ```zsh
-source /path/to/shell-core-tools/dirmarks/dirmarks.fnc
+source /path/to/core-toolkit-for-shell/dirmarks/dirmarks.fnc
 ```
 
 Then reload your shell:
@@ -61,5 +61,4 @@ npm run docs:dev
 ## Requirements
 
 - **zsh** or **bash**
-- **fzf** — required by `dirmarks` (`marks` command)
-- **peco** — required by `shell-stash` (interactive pop)
+- **fzf** — required by `dirmarks` (`marks` command) and `shell-stash` (interactive pop)

@@ -12,9 +12,9 @@
     "docs:dev": "npm run docs:dev",
     "docs:build": "npm run docs:build",
     "docs:preview": "npm run docs:preview",
-    "lint:bash": "bash -n backup/backup.sh && bash -n shell-stash/shell-stash.sh && bash -n tests/test_dirmarks.sh",
+    "lint:bash": "for file in backup/backup.sh dirmarks/dirmarks.fnc shell-stash/shell-stash.sh tests/*.sh; do bash -n \"$file\" || exit 1; done",
     "lint:zsh": "zsh -n dirmarks/dirmarks.fnc",
-    "test": "bash tests/test_dirmarks.sh zsh"
+    "test": "bash tests/test_dirmarks.sh zsh bash && bash tests/test_shell_stash.sh"
   },
   "primary_docs": {
     "investigation": "docs/L3_implementation/specification_summary.md",

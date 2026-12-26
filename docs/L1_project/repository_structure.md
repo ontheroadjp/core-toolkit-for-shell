@@ -5,7 +5,7 @@
 | `backup/` | backup の実装（`backup.sh`）と README |
 | `dirmarks/` | dirmarks の実装（`dirmarks.fnc`）と README |
 | `shell-stash/` | shell-stash の実装（`shell-stash.sh`）と README |
-| `tests/` | 動作テスト（`test_dirmarks.sh`） |
+| `tests/` | 動作テスト（`test_dirmarks.sh`、`test_shell_stash.sh`） |
 | `docs/*.md`、`docs/ja/`、`docs/zh/` | 公開サイトのページ（英語、日本語、中国語） |
 | `docs/.vitepress/` | 公開サイトの設定 |
 | `docs/.ai/`、`docs/L0_concept/`〜`docs/L3_implementation/` | 内部向けの設計文書。公開サイトには含めない |

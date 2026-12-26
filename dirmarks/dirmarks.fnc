@@ -2,21 +2,20 @@
 # dirmarks
 #----------------------------------------------------------------
 function _dirmarks() {
-    [ -z $DIRMARKS_DATA_DIR ] && {
+    [ -z "${DIRMARKS_DATA_DIR}" ] && {
         dirmarks="${HOME}/.local/share/dirmarks"
     } || dirmarks=${DIRMARKS_DATA_DIR}
-    mkdir -p ${dirmarks}
+    mkdir -p "${dirmarks}"
 
     case $1 in
         mark )
-            pwd > ${dirmarks}/${2}${2}
+            pwd > "${dirmarks}/${2}${2}"
             echo 'markd!'
             return 0
             ;;
         jump )
-            [ -f ${dirmarks}/${2}${2} ] && {
-                # cat ${dirmarks}/${2}${2}
-                cd $(cat ${dirmarks}/${2}${2})
+            [ -f "${dirmarks}/${2}${2}" ] && {
+                cd "$(cat "${dirmarks}/${2}${2}")"
             } || echo "not set."
             return 0
             ;;
@@ -24,8 +23,11 @@ function _dirmarks() {
 }
 
 function _cd_to_dirmarks() {
-    result=$(cat $(find ${DIRMARKS_DATA_DIR:-${HOME}/.local/share/dirmarks} -type f) | fzf)
-    [ ! -z ${result} ] && { cd ${result} }
+    local marked result
+    marked=$(find "${DIRMARKS_DATA_DIR:-${HOME}/.local/share/dirmarks}" -type f -exec cat {} + 2>/dev/null)
+    [ -z "${marked}" ] && { echo "not set."; return 0; }
+    result=$(printf '%s\n' "${marked}" | fzf)
+    [ -n "${result}" ] && cd "${result}"
 }
 
 alias mm='_dirmarks mark m'

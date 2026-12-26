@@ -2,7 +2,7 @@
 layout: home
 
 hero:
-  name: shell-core-tools
+  name: core-toolkit-for-shell
   text: Lightweight shell utilities
   tagline: A collection of minimal tools that make everyday terminal work faster.
   actions:
@@ -11,13 +11,13 @@ hero:
       link: /backup
     - theme: alt
       text: View on GitHub
-      link: https://github.com/ontheroadjp/shell-core-tools
+      link: https://github.com/ontheroadjp/core-toolkit-for-shell
 
 features:
   - title: backup
     details: Archive files and directories as timestamped tar.gz with one command. Backup, remove, restore, and clean up — four simple operations.
   - title: dirmarks
-    details: Bookmark up to 8 directories with single-letter marks and jump between them instantly. Interactive fuzzy selection with fzf.
+    details: Bookmark up to 2 directories with single-letter marks and jump between them instantly. Interactive fuzzy selection with fzf.
   - title: shell-stash
     details: A temporary holding area for files and directories. Move items in from any location and pop them back out when needed.
 ---

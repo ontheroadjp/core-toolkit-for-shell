@@ -7,7 +7,7 @@ Backup filenames are automatically timestamped: `bk_YYYYMMDD_<name>.tar.gz`.
 ## Installation
 
 ```zsh
-chmod +x /path/to/shell-core-tools/backup/backup.sh
+chmod +x /path/to/core-toolkit-for-shell/backup/backup.sh
 ```
 
 Optionally add to your `PATH`.

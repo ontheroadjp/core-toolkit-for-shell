@@ -20,7 +20,7 @@ jobs:
 
       - name: Check bash syntax
         run: |
-          for file in backup/backup.sh shell-stash/shell-stash.sh tests/test_dirmarks.sh; do
+          for file in backup/backup.sh dirmarks/dirmarks.fnc shell-stash/shell-stash.sh tests/*.sh; do
             bash -n "$file"
           done
 
@@ -28,7 +28,10 @@ jobs:
         run: zsh -n dirmarks/dirmarks.fnc
 
       - name: Test dirmarks
-        run: bash tests/test_dirmarks.sh zsh
+        run: bash tests/test_dirmarks.sh zsh bash
+
+      - name: Test shell-stash
+        run: bash tests/test_shell_stash.sh
 
   docs:
     runs-on: ubuntu-latest
