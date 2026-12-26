@@ -36,6 +36,14 @@ const zhSidebar = [
 export default defineConfig({
   title: 'shell-core-tools',
   base: '/shell-core-tools/',
+  // docs/ also holds internal project docs; keep them off the public site.
+  srcExclude: [
+    '.ai/**',
+    'L0_concept/**',
+    'L1_project/**',
+    'L2_development/**',
+    'L3_implementation/**',
+  ],
 
   locales: {
     root: {

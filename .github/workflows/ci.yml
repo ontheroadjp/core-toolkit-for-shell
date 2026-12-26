@@ -1,0 +1,55 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  shell:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Install zsh
+        run: sudo apt-get update && sudo apt-get install -y zsh
+
+      - name: Check bash syntax
+        run: |
+          for file in backup/backup.sh shell-stash/shell-stash.sh tests/test_dirmarks.sh; do
+            bash -n "$file"
+          done
+
+      - name: Check zsh syntax
+        run: zsh -n dirmarks/dirmarks.fnc
+
+      - name: Test dirmarks
+        run: bash tests/test_dirmarks.sh zsh
+
+  docs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - run: npm run docs:build
+
+      - name: Check that internal docs are not published
+        run: |
+          leaked="$(find docs/.vitepress/dist | grep -E '/(\.ai|L[0-9]_)|_L[0-9]_' || true)"
+          if [ -n "$leaked" ]; then
+            printf 'internal docs in the build output:\n%s\n' "$leaked"
+            exit 1
+          fi
