@@ -9,13 +9,13 @@ Backup filenames are automatically timestamped: `bk_YYYYMMDD_<name>.tar.gz`.
 Make the script executable and add it to your `PATH`:
 
 ```bash
-chmod +x /path/to/shell-core-tools/backup/backup.sh
+chmod +x /path/to/core-toolkit-for-shell/backup/backup.sh
 ```
 
 Add to `PATH` (add this line to your `~/.zshrc` or `~/.bashrc`):
 
 ```bash
-export PATH="/path/to/shell-core-tools/backup:$PATH"
+export PATH="/path/to/core-toolkit-for-shell/backup:$PATH"
 ```
 
 ## Commands

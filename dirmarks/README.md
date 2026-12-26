@@ -9,7 +9,7 @@ Marks are persisted to `~/.local/share/dirmarks/` (or `$DIRMARKS_DATA_DIR` if se
 Source `dirmarks.fnc` in your `~/.zshrc` or `~/.bashrc`:
 
 ```zsh
-source /path/to/shell-core-tools/dirmarks/dirmarks.fnc
+source /path/to/core-toolkit-for-shell/dirmarks/dirmarks.fnc
 ```
 
 ## Usage
@@ -22,12 +22,6 @@ Double the letter to mark the current directory:
 |---------|---------------------------|
 | `mm` | `m` |
 | `nn` | `n` |
-| `jj` | `j` |
-| `kk` | `k` |
-| `ll` | `l` |
-| `ii` | `i` |
-| `oo` | `o` |
-| `uu` | `u` |
 
 ### Jumping to a marked directory
 
@@ -36,7 +30,6 @@ Use the single letter to jump:
 ```zsh
 m   # jump to directory marked as 'm'
 n   # jump to directory marked as 'n'
-# ... and so on for j, k, l, i, o, u
 ```
 
 ### Interactive jump (requires `fzf`)

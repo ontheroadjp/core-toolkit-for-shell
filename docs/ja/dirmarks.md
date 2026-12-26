@@ -13,7 +13,7 @@
 `dirmarks.fnc` を `~/.zshrc` または `~/.bashrc` でソースします。
 
 ```bash
-source /path/to/shell-core-tools/dirmarks/dirmarks.fnc
+source /path/to/core-toolkit-for-shell/dirmarks/dirmarks.fnc
 ```
 
 シェルをリロード：
@@ -38,12 +38,6 @@ export DIRMARKS_DATA_DIR="$HOME/.config/dirmarks"
 |---------|--------------|
 | `mm` | `m` |
 | `nn` | `n` |
-| `jj` | `j` |
-| `kk` | `k` |
-| `ll` | `l` |
-| `ii` | `i` |
-| `oo` | `o` |
-| `uu` | `u` |
 
 ### マークしたディレクトリにジャンプ
 
@@ -53,7 +47,6 @@ export DIRMARKS_DATA_DIR="$HOME/.config/dirmarks"
 |---------|------|
 | `m` | `m` としてマークしたディレクトリへジャンプ |
 | `n` | `n` としてマークしたディレクトリへジャンプ |
-| `j` ～ `u` | 同様 |
 
 ### インタラクティブジャンプ
 

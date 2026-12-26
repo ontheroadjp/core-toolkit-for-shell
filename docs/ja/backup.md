@@ -9,13 +9,13 @@
 スクリプトに実行権限を付与し、`PATH` に追加します。
 
 ```bash
-chmod +x /path/to/shell-core-tools/backup/backup.sh
+chmod +x /path/to/core-toolkit-for-shell/backup/backup.sh
 ```
 
 `~/.zshrc` または `~/.bashrc` に追加：
 
 ```bash
-export PATH="/path/to/shell-core-tools/backup:$PATH"
+export PATH="/path/to/core-toolkit-for-shell/backup:$PATH"
 ```
 
 ## コマンド

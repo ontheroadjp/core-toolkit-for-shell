@@ -7,13 +7,13 @@
 スクリプトに実行権限を付与します。
 
 ```bash
-chmod +x /path/to/shell-core-tools/shell-stash/shell-stash.sh
+chmod +x /path/to/core-toolkit-for-shell/shell-stash/shell-stash.sh
 ```
 
 `PATH` に追加（`~/.zshrc` または `~/.bashrc`）：
 
 ```bash
-export PATH="/path/to/shell-core-tools/shell-stash:$PATH"
+export PATH="/path/to/core-toolkit-for-shell/shell-stash:$PATH"
 ```
 
 スタッシュディレクトリはデフォルトで `~/.local/share/shell-stash/` です。変更する場合：

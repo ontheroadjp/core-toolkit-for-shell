@@ -7,13 +7,13 @@ Shell 中的临时文件暂存区。可以从任意目录将文件或目录放�
 赋予脚本执行权限：
 
 ```bash
-chmod +x /path/to/shell-core-tools/shell-stash/shell-stash.sh
+chmod +x /path/to/core-toolkit-for-shell/shell-stash/shell-stash.sh
 ```
 
 添加到 `PATH`（在 `~/.zshrc` 或 `~/.bashrc` 中）：
 
 ```bash
-export PATH="/path/to/shell-core-tools/shell-stash:$PATH"
+export PATH="/path/to/core-toolkit-for-shell/shell-stash:$PATH"
 ```
 
 暂存目录默认为 `~/.local/share/shell-stash/`。如需自定义：

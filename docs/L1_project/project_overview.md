@@ -17,7 +17,7 @@
 ## 技術スタック
 
 - シェル: `backup` と `shell-stash` の shebang は `/bin/bash`（根拠: `backup/backup.sh:1`、`shell-stash/shell-stash.sh:1`）。
-- 外部コマンド: `fzf`。`marks` と、名前を省略した pop で使う（根拠: `dirmarks/dirmarks.fnc:27`、`shell-stash/shell-stash.sh:60`）。
+- 外部コマンド: `fzf`。`marks` と、名前を省略した pop で使う（根拠: `dirmarks/dirmarks.fnc:29`、`shell-stash/shell-stash.sh:60`）。
 - ドキュメントサイト: VitePress 1.6.4（根拠: `package-lock.json` の `node_modules/vitepress`）。英語・日本語・中国語の3言語（根拠: `docs/.vitepress/config.mts:locales`）。
 - 本番依存の npm パッケージはない（根拠: `package.json`）。
 

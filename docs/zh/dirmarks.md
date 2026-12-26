@@ -13,7 +13,7 @@
 在 `~/.zshrc` 或 `~/.bashrc` 中 source `dirmarks.fnc`：
 
 ```bash
-source /path/to/shell-core-tools/dirmarks/dirmarks.fnc
+source /path/to/core-toolkit-for-shell/dirmarks/dirmarks.fnc
 ```
 
 重新加载 Shell：
@@ -38,12 +38,6 @@ export DIRMARKS_DATA_DIR="$HOME/.config/dirmarks"
 |------|-----------|
 | `mm` | `m` |
 | `nn` | `n` |
-| `jj` | `j` |
-| `kk` | `k` |
-| `ll` | `l` |
-| `ii` | `i` |
-| `oo` | `o` |
-| `uu` | `u` |
 
 ### 跳转到标记目录
 
@@ -53,7 +47,6 @@ export DIRMARKS_DATA_DIR="$HOME/.config/dirmarks"
 |------|------|
 | `m` | 跳转到标记为 `m` 的目录 |
 | `n` | 跳转到标记为 `n` 的目录 |
-| `j` ～ `u` | 同上 |
 
 ### 交互式跳转
 

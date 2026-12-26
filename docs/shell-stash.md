@@ -7,13 +7,13 @@ A temporary stash for files and directories in the shell. Move items into the st
 Make the script executable:
 
 ```bash
-chmod +x /path/to/shell-core-tools/shell-stash/shell-stash.sh
+chmod +x /path/to/core-toolkit-for-shell/shell-stash/shell-stash.sh
 ```
 
 Optionally add to your `PATH`:
 
 ```bash
-export PATH="/path/to/shell-core-tools/shell-stash:$PATH"
+export PATH="/path/to/core-toolkit-for-shell/shell-stash:$PATH"
 ```
 
 The stash directory defaults to `~/.local/share/shell-stash/`. Override with `$SHELL_STASH_DATA_DIR`:

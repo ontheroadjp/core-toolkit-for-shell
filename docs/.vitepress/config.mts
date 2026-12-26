@@ -34,8 +34,8 @@ const zhSidebar = [
 ]
 
 export default defineConfig({
-  title: 'shell-core-tools',
-  base: '/shell-core-tools/',
+  title: 'core-toolkit-for-shell',
+  base: '/core-toolkit-for-shell/',
   // docs/ also holds internal project docs; keep them off the public site.
   srcExclude: [
     '.ai/**',
@@ -86,7 +86,7 @@ export default defineConfig({
 
   themeConfig: {
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/ontheroadjp/shell-core-tools' },
+      { icon: 'github', link: 'https://github.com/ontheroadjp/core-toolkit-for-shell' },
     ],
     footer: {
       message: 'Released under the MIT License.',
