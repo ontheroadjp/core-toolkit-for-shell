@@ -1,0 +1,23 @@
+{
+  "repo_id": "core-toolkit-for-shell",
+  "package_manager": "npm",
+  "doc_roots": [
+    "docs/L0_concept",
+    "docs/L1_project",
+    "docs/L2_development",
+    "docs/L3_implementation"
+  ],
+  "commands": {
+    "install": "npm ci",
+    "docs:dev": "npm run docs:dev",
+    "docs:build": "npm run docs:build",
+    "docs:preview": "npm run docs:preview",
+    "lint:bash": "bash -n backup/backup.sh && bash -n shell-stash/shell-stash.sh && bash -n tests/test_dirmarks.sh",
+    "lint:zsh": "zsh -n dirmarks/dirmarks.fnc",
+    "test": "bash tests/test_dirmarks.sh zsh"
+  },
+  "primary_docs": {
+    "investigation": "docs/L3_implementation/specification_summary.md",
+    "structure": "docs/L1_project/repository_structure.md"
+  }
+}
