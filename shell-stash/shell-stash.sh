@@ -58,9 +58,17 @@ case "${arg[0]}" in
     p | pop )
         if [ -z "${arg[1]}" ]; then
             selected=$(find "${stashDir}" -mindepth 1 -maxdepth 1 -exec basename {} \; | fzf --prompt "Shell Stash> ")
+            # Without a name the target would be the stash directory itself.
+            [ -n "${selected}" ] || exit 1
             target="${stashDir}/${selected}"
         else
             target="${stashDir}/${arg[1]}"
+        fi
+
+        # A name such as "/" or "../x" would move the stash itself or something outside it.
+        if [ "${target}" -ef "${stashDir}" ] || [[ "${target#"${stashDir}"}/" == */../* ]]; then
+            echo "no file/dir"
+            exit 1
         fi
 
         if [ -e "$(basename "${target}")" ]; then
