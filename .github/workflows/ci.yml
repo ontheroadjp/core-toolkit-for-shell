@@ -56,3 +56,15 @@ jobs:
             printf 'internal docs in the build output:\n%s\n' "$leaked"
             exit 1
           fi
+
+  ci-gate:
+    if: always() && github.event_name == 'pull_request'
+    needs: [shell, docs]
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions: {}
+    env:
+      RESULTS: ${{ join(needs.*.result, ' ') }}
+    steps:
+      - name: Check the results of all needed jobs
+        run: '[[ "$RESULTS" =~ ^(success|skipped)( (success|skipped))*$ && "$RESULTS" == *success* ]]'
